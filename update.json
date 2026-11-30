@@ -1,8 +1,8 @@
 
 {
-  "versionCode": 7,
-  "versionName": "1.5",
+  "versionCode": 8,
+  "versionName": "1.5.1",
   "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/latest/download/Rainbow-TV.apk",
-  "sha256": "1b4ae1a3aba2932477443b77b6d4db7a6335ef07119ce2dccb8997c28418ccf1",
-  "releaseNotes": "Rainbow TV 1.5 - Fixed Vasantham TV ordering in main channel listing and split-screen drawer. Vasantham is 7th in ALL and 3rd in International Tamil."
+  "sha256": "a6abb91a4afed5124f1d6d24aebcce90d0f00bc4619524041154fec3a4058163",
+  "releaseNotes": "Rainbow TV 1.5.1 - Latest release with improvements and updates."
 }
