@@ -1,8 +1,7 @@
-
 {
-  "versionCode": 8,
-  "versionName": "1.5.1",
+  "versionCode": 10,
+  "versionName": "1.5.3",
   "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/latest/download/Rainbow-TV.apk",
-  "sha256": "a6abb91a4afed5124f1d6d24aebcce90d0f00bc4619524041154fec3a4058163",
-  "releaseNotes": "Rainbow TV 1.5.1 - Latest release with improvements and updates."
+  "sha256": "9e1ade93419152b78ac2075ac783c522e775a8207260eb58ce829d1cd15f7ccc",
+  "releaseNotes": "Rainbow TV 1.5.3 - Installation page sizing fixed. Original design preserved. Master activation working."
 }
