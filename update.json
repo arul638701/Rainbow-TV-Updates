@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 10,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/latest/download/Rainbow-TV.apk",
-  "sha256": "9e1ade93419152b78ac2075ac783c522e775a8207260eb58ce829d1cd15f7ccc",
-  "releaseNotes": "Rainbow TV 1.5.3 - Installation page sizing fixed. Original design preserved. Master activation working."
+  "versionCode": 13,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/download/v1.5.6/Rainbow-TV-1.5.6.apk",
+  "sha256": "26e6e47bf5568ac5221d22d9cde853a773923043a8db28f8af9b6503ce763871",
+  "releaseNotes": "Rainbow TV 1.5.6 - Updated Tamil Thirai 1, 2 and 3 with MOVIEZONE logo. Existing functionality and playback preserved."
 }
