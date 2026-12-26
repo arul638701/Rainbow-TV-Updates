@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 15,
-  "versionName": "1.5.8",
+  "versionCode": 16,
+  "versionName": "1.5.9",
   "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/latest/download/Rainbow_TV.apk",
-  "sha256": "05d3fcd7640bd475acae1ab3eccf13f53ba63d98c7626bbff714eb34fe76573f",
-  "releaseNotes": "App bug fixes."
+  "sha256": "d4933a8009d7e0fd08e212373869d83d0e6b684ca757413ab64c4b8d694a9979",
+  "releaseNotes": "Fixed SFlex HLS playback compatibility. Improved Makkal TV, Sony PIX HD, Vasanth and Sony BBC Earth HD playback. Widevine and ClearKey DRM support retained."
 }
