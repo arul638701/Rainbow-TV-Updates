@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 17,
-  "versionName": "1.5.10",
-  "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/download/v1.5.10/Rainbow_TV.apk",
-  "sha256": "6f05fb66059e28f34acf03de356791d144fe8a8f2693c6e4c03065d7692603b1",
-  "releaseNotes": "Fixed update installation failure, improved compatibility and playback stability."
+  "versionCode": 16,
+  "versionName": "1.5.9",
+  "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/download/v1.5.9/Rainbow_TV.apk",
+  "sha256": "d4933a8009d7e0fd08e212373869d83d0e6b684ca757413ab64c4b8d694a9979",
+  "releaseNotes": "Bugs fixed and performance improved."
 }
