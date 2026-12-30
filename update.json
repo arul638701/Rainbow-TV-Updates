@@ -3,7 +3,5 @@
   "versionName": "1.5.11",
   "apkUrl": "https://github.com/arul638701/Rainbow-TV-Updates/releases/download/v1.5.11/Rainbow_TV_1.5.11.apk",
   "sha256": "1df2310b04666d17171d94a27f990bcc62ea9bdfc19b8c00447f39c03dfc88c7",
-  "releaseNotes": "Added the ability to switch to the next or previous channel by swiping the screen.
-​Added the ability to favorite a channel by long-pressing its logo.
-​Bug fixes and performance improvements."
+  "releaseNotes": "Bug fixes and performance improvements."
 }
